@@ -1,0 +1,971 @@
+[
+  {
+    "timestamp": 1748007689.6429677,
+    "type": "search_results",
+    "query": "AI",
+    "results": [
+      {
+        "url": "https://openai.com/",
+        "title": "OpenAI",
+        "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://deepai.org/chat/what-is-ai",
+        "title": "What is AI - DeepAI",
+        "snippet": "What isAI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making?AIlearns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What isAI'spotential for transforming our future?",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "title": "Artificial intelligence - Wikipedia",
+        "snippet": "Learn about the definition, history, goals, and applications of artificial intelligence (AI), the field of computer science that develops and studies methods and software that enable machines to perform tasks typically associated with human intelligence. Explore the subfields, techniques, challenges, and impacts ofAIresearch and development.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+        "snippet": "Learn about artificial intelligence (AI), the ability of a computer or robot to perform tasks like humans. ExploreAIapplications, companies, history, news, and ethical questions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://ai.google/learn-ai-skills/",
+        "title": "Google AI - Understanding AI: AI tools, training, and skills",
+        "snippet": "Google offers variousAI-powered programs, training, and tools to help advance your skills. DevelopAIskills and view available resources.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+        "title": "What is artificial intelligence (AI)? - IBM",
+        "snippet": "Learn about the concepts, types and applications of artificial intelligence (AI), a technology that enables computers and machines to simulate human intelligence. Explore the latest trends and breakthroughs in generativeAI, a technology that can create original content such as text, images, video and more.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.coursera.org/learn/google-introduction-to-ai",
+        "title": "Introduction to AI - Coursera",
+        "snippet": "Offered by Google. Discover howAIworks and explore foundationalAIconcepts, such as machine learning. Learn about the rise of generative ... Enroll for free.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://pg-p.ctme.caltech.edu/blog/ai-ml/what-is-artificial-intelligence",
+        "title": "What is Artificial Intelligence? A Comprehensive Guide for Beginners ...",
+        "snippet": "AIis a game-changing technology that is becoming more pervasive in our daily and professional lives. But what is Artificial Intelligence, and what doesAImean? At a high level, just imagine a world where computers aren't just machines that follow manual instructions but have brains of their own. We're talking about creating smart systems like humans that can \"think,\" learn, reason ...",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.investopedia.com/terms/a/artificial-intelligence-ai.asp",
+        "title": "Artificial Intelligence (AI): What It Is, How It Works, Types, and Uses",
+        "snippet": "Artificial intelligence technology allows computers and machines to simulate human intelligence and problem-solving capabilities.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.bloomberg.com/features/2025-artificial-intelligence-future/",
+        "title": "Why the AI Future Is Unfolding Faster Than Anyone Expected",
+        "snippet": "AI-generated content is becoming so pervasive online that it could soon sap the web of any practical utility, and the Pentagon is using machine learning to hasten humanity's possible contact ...",
+        "source": "duckduckgo"
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748007692.1676347,
+    "type": "interaction",
+    "query": "AI",
+    "results": [
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://openai.com/",
+          "title": "Unknown",
+          "error": "HTTP Error: 403"
+        }
+      },
+      {
+        "summary": "# What is AI ### What is AI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What is AI's potential for transforming our future?",
+        "key_points": [
+          "making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self",
+          "driving cars. What is AI's potential for transforming our future? ### Wanna learn more? Just start chatting and have all your questions answered! × ## Enjoying the experience? Rate DeepAI! Copied! Upload Successful! Upload Unsuccessful. Please try again. Summarizing! An error has occurred Standard [Chat with AI Characters!](/characters) [AI Text Generator](/chat/text",
+          "generator) [Math AI](/chat/mathematics) [AI Poem Generator](/chat/poet) [AI Storyteller](/chat/storyteller) [ChatGPT Alternative](/chat/chatgpt"
+        ],
+        "source": {
+          "url": "https://deepai.org/chat/what-is-ai",
+          "title": " What is AI "
+        }
+      },
+      {
+        "summary": "[](/wiki/Wikipedia:Protection_policy#semi \"This article is semi-protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on --- Artificial intelligence (AI) [](/wiki/File:Dall-e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals * [Artificial general intelligence](/wiki/Artificial_general_intelligence \"Artificial general intelligence\") * [Intelligent agent](/wiki/Intelligent_agent \"Intelligent agent\") * [Recursive self-improvement](/wiki/Recursive_self-improvement \"Recursive self-improvement\") * [Planning](/wiki/Automated_planning_and_scheduling \"Automated planning and scheduling\") * [Computer vision](/wiki/Computer_vision \"Computer vision\") * [General game playing](/wiki/General_game_playing \"General game playing\") * [Knowledge representation](/wiki/Knowledge_representation_and_reasoning \"Knowledge representation and reasoning\") * [Natural language processing](/wiki/Natural_language_processing \"Natural language processing\") * [Robotics](/wiki/Robotics \"Robotics\") * [AI safety](/wiki/AI_safety \"AI safety\") Approaches * [Machine learning](/wiki/Machine_learning \"Machine learning\") * [Symbolic](/wiki/Symbolic_artificial_intelligence \"Symbolic artificial intelligence\") * [Deep learning](/wiki/Deep_learning \"Deep learning\") * [Bayesian networks](/wiki/Bayesian_network \"Bayesian network\") * [Evolutionary algorithms](/wiki/Evolutionary_algorithm \"Evolutionary algorithm\") * [Hybrid intelligent systems](/wiki/Hybrid_intelligent_system \"Hybrid intelligent system\") * [Systems integration](/wiki/Artificial_intelligence_systems_integration \"Artificial intelligence systems integration\") [Applications](/wiki/Applications_of_artificial_intelligence \"Applications of artificial intelligence\") * [Bioinformatics](/wiki/Machine_learning_in_bioinformatics \"Machine learning in bioinformatics\") * [Deepfake](/wiki/Deepfake \"Deepfake\") * [Earth sciences](/wiki/Machine_learning_in_earth_sciences \"Machine learning in earth sciences\") * [ Finance ](/wiki/Applications_of_artificial_intelligence#Finance \"Applications of artificial intelligence\") * [Generative AI](/wiki/Generative_artificial_intelligence \"Generative artificial intelligence\") * [Art](/wiki/Artificial_intelligence_art \"Artificial intelligence art\") * [Audio](/wiki/Generative_audio \"Generative audio\") * [Music](/wiki/Music_and_artificial_intelligence \"Music and artificial intelligence\") * [Government](/wiki/Artificial_intelligence_in_government \"Artificial intelligence in government\") * [Healthcare](/wiki/Artificial_intelligence_in_healthcare \"Artificial intelligence in healthcare\") * [Mental health](/wiki/Artificial_intelligence_in_mental_health \"Artificial intelligence in mental health\") * [Industry](/wiki/Artificial_intelligence_in_industry \"Artificial intelligence in industry\") * [Translation](/wiki/Machine_translation \"Machine translation\") * [ Military ](/wiki/Artificial_intelligence_arms_race \"Artificial intelligence arms race\") * [Physics](/wiki/Machine_learning_in_physics \"Machine learning in physics\") * [Projects](/wiki/List_of_artificial_intelligence_projects \"List of artificial intelligence projects\") [Philosophy](/wiki/Philosophy_of_artificial_intelligence \"Philosophy of artificial intelligence\") * [Artificial consciousness](/wiki/Artificial_consciousness \"Artificial consciousness\") * [Chinese room](/wiki/Chinese_room \"Chinese room\") * [Friendly AI](/wiki/Friendly_artificial_intelligence \"Friendly artificial intelligence\") * [Control problem](/wiki/AI_control_problem \"AI control problem\")/[Takeover](/wiki/AI_takeover \"AI takeover\") * [Ethics](/wiki/Ethics_of_artificial_intelligence \"Ethics of artificial intelligence\") * [Existential risk](/wiki/Existential_risk_from_artificial_general_intelligence \"Existential risk from artificial general intelligence\") * [Turing test](/wiki/Turing_test \"Turing test\") * [Uncanny valley](/wiki/Uncanny_valley \"Uncanny valley\") [History](/wiki/History_of_artificial_intelligence \"History of artificial intelligence\") * [Timeline](/wiki/Timeline_of_artificial_intelligence \"Timeline of artificial intelligence\") * [Progress](/wiki/Progress_in_artificial_intelligence \"Progress in artificial intelligence\") * [AI winter](/wiki/AI_winter \"AI winter\") * [AI boom](/wiki/AI_boom \"AI boom\") Glossary * [Glossary](/wiki/Glossary_of_artificial_intelligence \"Glossary of artificial intelligence\") * [v](/wiki/Template:Artificial_intelligence \"Template:Artificial intelligence\") * [t](/wiki/Template_talk:Artificial_intelligence \"Template talk:Artificial intelligence\") * [e](/wiki/Special:EditPage/Template:Artificial_intelligence \"Special:EditPage/Template:Artificial intelligence\") Artificial intelligence (AI) refers to the capability of [computational systems](/wiki/Computer \"Computer\") to perform tasks typically associated with [human intelligence](/wiki/Human_intelligence \"Human intelligence\"), such as learning, reasoning, problem-solving, perception, and decision-making.",
+        "key_points": [
+          "protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on",
+          "Artificial intelligence (AI) [](/wiki/File:Dall",
+          "e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "title": "Artificial intelligence - Wikipedia"
+        }
+      },
+      {
+        "summary": "[ artificial intelligence](https://www.britannica.com/technology/artificial-intelligence) Table of Contents * [Introduction & Top Questions](/technology/artificial-intelligence) * [What is intelligence?](/technology/artificial-intelligence#ref219078) * [Learning](/technology/artificial-intelligence#ref219079) * [Reasoning](/technology/artificial-intelligence/Reasoning) * [Problem solving](/technology/artificial-intelligence/Reasoning#ref219081) * [Perception](/technology/artificial-intelligence/Reasoning#ref219082) * [Language](/technology/artificial-intelligence/Reasoning#ref219083) * [Methods and goals in AI](/technology/artificial-intelligence/Methods-and-goals-in-AI) * [Symbolic vs. connectionist approaches](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219085) * [Artificial general intelligence (AGI), applied AI, and cognitive simulation](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219086) * [AI technology](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380007) * [Machine learning](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380008) * [Large language models and natural language processing](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380009) * [Autonomous vehicles](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380010) * [Virtual assistants](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380011) * [Risks](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380012) * [Is artificial general intelligence (AGI) possible?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible) * [Want to learn more?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible#ref388904) [ References & Edit History](https://www.britannica.com/technology/artificial-intelligence/additional-info) [ Quick Facts & Related Topics](/facts/artificial-intelligence) [ Images & Videos](https://www.britannica.com/technology/artificial-intelligence/images-videos) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [ ](https://cdn.britannica.com/72/96672-050-44278067/3d-facial-recognition-program.jpg) [ ](https://cdn.britannica.com/62/71262-050-25BFC8AB/Garry-Kasparov-Deep-Blue-IBM-computer.jpg) [ ](https://cdn.britannica.com/94/248994-050-ACACA5D2/Unreal-Keanu-Reeves-TikTok-account-on.jpg) [ ](https://cdn.britannica.com/11/239811-050-E7D2231E/ChatGPT-Conversation-Encyclopedia-article.jpg) [ ](https://cdn.britannica.com/97/248597-050-A94670A5/Aerial-Google-data-center-eemshaven-Holland-the-netherlands.jpg) [ ](https://cdn.britannica.com/75/65775-004-28DCB46E/robot-Attila-Hannibal-robots-exploration-research-project.jpg) [ ](https://cdn.britannica.com/76/65776-004-16019FEB/Genghis-robot-MIT-efficacy-robots-surface-Martian.jpg) [ ](https://cdn.britannica.com/56/65356-004-2DB7470F/Herbert-Simon-robot-compass-laser-scanner-sensors-1987.jpg) [ ](https://cdn.britannica.com/74/65774-004-6505892A/Mars-Rover-Research-Project-Three-stages-robot.jpg) For Students [ ](/summary/artificial-intelligence) [artificial intelligence summary](/summary/artificial-intelligence) Quizzes [ ](/quiz/computers-and-technology) [Computers and Technology Quiz](/quiz/computers-and-technology) Related Questions * [ What is artificial intelligence?](/question/What-is-artificial-intelligence) Read Next [ ](/story/the-future-of-information-and-education) [The Future of Information and Education](/story/the-future-of-information-and-education) [ ](/story/history-of-technology-timeline) [History of Technology Timeline](/story/history-of-technology-timeline) [ ](/story/pro-and-con-artificial-intelligence) [Pro and Con: Artificial Intelligence](/story/pro-and-con-artificial-intelligence) Discover [ ](/list/10-greatest-baseball-players-of-all-time) [10 Greatest Baseball Players of All Time](/list/10-greatest-baseball-players-of-all-time) [ ](/story/the-disappearance-of-amelia-earhart) [The Disappearance of Amelia Earhart](/story/the-disappearance-of-amelia-earhart) [ ](/story/poker-hands-ranked) [Poker Hands Ranked](/story/poker-hands-ranked) [ ](/story/what-is-the-emoluments-clause) [What Is the Emoluments Clause?](/story/what-is-the-emoluments-clause) [ ](/list/12-novels-considered-the-greatest-book-ever-written) [12 Novels Considered the “Greatest Book Ever Written”](/list/12-novels-considered-the-greatest-book-ever-written) [ ](/list/10-inventions-that-changed-your-world) [10 Inventions That Changed Your World](/list/10-inventions-that-changed-your-world) [ ](/story/why-is-a-bakers-dozen-13) [Why Is a Baker’s Dozen 13?](/story/why-is-a-bakers-dozen-13) Contents [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [artificial intelligence](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) Image generated by the Stable Diffusion model from the prompt “the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings,” which is the definition of artificial intelligence (AI) in the Encyclopædia Britannica article on the subject. Stable Diffusion is trained on a large set of images paired with textual descriptions and uses natural language processing (NLP) to generate an image.",
+        "key_points": [
+          "intelligence) Table of Contents",
+          "[Introduction & Top Questions](/technology/artificial",
+          "intelligence)"
+        ],
+        "source": {
+          "url": "https://www.britannica.com/technology/artificial-intelligence",
+          "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, & Facts | Britannica"
+        }
+      },
+      {
+        "summary": "No content available for summarization.",
+        "key_points": [
+          "No key points could be extracted."
+        ],
+        "source": {
+          "url": "https://ai.google/learn-ai-skills/",
+          "title": "\n      \n        \n        Google AI -\n      \n      \n        Understanding AI: AI tools, training, and skills\n      \n    "
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence (AI)? 9 August 2024 Link copied [ ](https://www.linkedin.com/shareArticle?url=https://www.ibm.com/think/topics/artificial-intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial-intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial-intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole-stryker) Editorial Lead, AI Models [ Eda Kavlakoglu ](https://www.ibm.com/think/author/eda-kavlakoglu) Program Manager ## What is AI? Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+        "key_points": [
+          "intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial",
+          "intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial",
+          "intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole"
+        ],
+        "source": {
+          "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | IBM"
+        }
+      },
+      {
+        "summary": "Introduction to AI # Introduction to AI This course is part of [Google AI Essentials Specialization](/specializations/ai-essentials-google) Instructor: [Google Career Certificates](/instructor/google-career-certificates) Top Instructor Enroll for Free Starts May 23 3,764 already enrolled Included with •[Learn more](/courseraplus) 1 module Gain insight into a topic and learn the fundamentals. 4.7 (54 reviews) Beginner level Recommended experience ## Recommended experience Beginner level Beginner - no experience required to start OK 1 hour to complete Flexible schedule Learn at your own pace * * * 1 module Gain insight into a topic and learn the fundamentals. 4.7 (54 reviews) Beginner level Recommended experience ## Recommended experience Beginner level Beginner - no experience required to start OK 1 hour to complete Flexible schedule Learn at your own pace ## What you'll learn * Define the field of AI * Explain how AI functions at a basic level, including how AI technology is trained to learn from data * Describe the capabilities and limitations of AI tools * Recognize the importance of human oversight when using AI ## Skills you'll gain * [Artificial Intelligence](https://www.coursera.org/courses?query=artificial%20intelligence) * [Generative AI](https://www.coursera.org/courses?query=generative%20ai) * [Data Ethics](https://www.coursera.org/courses?query=data%20ethics) * [Machine Learning Software](https://www.coursera.org/courses?query=machine%20learning%20software) * [Machine Learning](https://www.coursera.org/courses?query=machine%20learning) * [Artificial Intelligence and Machine Learning (AI/ML)](https://www.coursera.org/courses?query=artificial%20intelligence%20and%20machine%20learning%20\\(ai%2Fml\\)) ## Details to know Shareable certificate Add to your LinkedIn profile Recently updated!",
+        "key_points": [
+          "essentials",
+          "google) Instructor: [Google Career Certificates](/instructor/google",
+          "career"
+        ],
+        "source": {
+          "url": "https://www.coursera.org/learn/google-introduction-to-ai",
+          "title": "Introduction to AI | Coursera"
+        }
+      },
+      {
+        "summary": "* [AI ML](https://pg-p.ctme.caltech.edu/ai-ml) [Caltech Bootcamp](https://pg-p.ctme.caltech.edu) / [Blog](https://pg-p.ctme.caltech.edu/blog) / []() / # What is Artificial Intelligence? A Comprehensive Guide for Beginners * [ Written by Karin Kelley ](https://pg-p.ctme.caltech.edu/blog/author/karinkelley) * | * Updated on November 27, 2023 AI is a game-changing technology that is becoming more pervasive in our daily and professional lives. But what is Artificial Intelligence, and what does AI mean?",
+        "key_points": [
+          "[AI ML](https://pg",
+          "p.ctme.caltech.edu/ai",
+          "ml) [Caltech Bootcamp](https://pg"
+        ],
+        "source": {
+          "url": "https://pg-p.ctme.caltech.edu/blog/ai-ml/what-is-artificial-intelligence",
+          "title": "What is Artificial Intelligence? A Comprehensive Guide for Beginners - Caltech"
+        }
+      },
+      {
+        "summary": "Table of Contents Expand Table of Contents * What Is Artificial Intelligence (AI)? * How It Works * Types * Uses * FAQs * The Bottom Line Daniel Fishel / Investopedia Close ## What Is Artificial Intelligence (AI)? Artificial intelligence (AI) technology allows computers and machines to [simulate human intelligence](https://www.investopedia.com/terms/k/knowledge-engineering.asp) and problem-solving tasks.",
+        "key_points": [
+          "What Is Artificial Intelligence (AI)?",
+          "How It Works",
+          "Types"
+        ],
+        "source": {
+          "url": "https://www.investopedia.com/terms/a/artificial-intelligence-ai.asp",
+          "title": "Artificial Intelligence (AI): What It Is, How It Works, Types, and Uses"
+        }
+      },
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://www.bloomberg.com/features/2025-artificial-intelligence-future/",
+          "title": "Unknown",
+          "error": "HTTP Error: 403"
+        }
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748007998.5792627,
+    "type": "search_results",
+    "query": "AI",
+    "results": [
+      {
+        "url": "https://openai.com/",
+        "title": "OpenAI",
+        "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://deepai.org/chat/what-is-ai",
+        "title": "What is AI - DeepAI",
+        "snippet": "What isAI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making?AIlearns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What isAI'spotential for transforming our future?",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://chatgpt.com/",
+        "title": "ChatGPT",
+        "snippet": "ChatGPT is a free and easy-to-use chatbot that can help you with writing, learning, brainstorming and more. You can ask it anything and it will respond with relevant information, inspiration or suggestions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "title": "Artificial intelligence - Wikipedia",
+        "snippet": "Learn about the definition, history, goals, and applications of artificial intelligence (AI), the field of computer science that develops and studies methods and software that enable machines to perform tasks typically associated with human intelligence. Explore the subfields, techniques, challenges, and impacts ofAIresearch and development.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+        "snippet": "Learn about artificial intelligence (AI), the ability of a computer or robot to perform tasks like humans. ExploreAIapplications, companies, history, news, and ethical questions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+        "title": "What is Artificial Intelligence (AI)? - Google Cloud",
+        "snippet": "Learn the basics ofAI, how it works, and its types and applications. Explore the benefits ofAIfor individuals and businesses, and how to get started with Google Cloud.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+        "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
+        "snippet": "Learn what artificial intelligence (AI) is, how it's used today, and what it may do in the future. Explore different types ofAI, such as machine learning, deep learning, and natural language processing, and their applications in various industries.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+        "title": "What is artificial intelligence (AI)? - IBM",
+        "snippet": "Learn about the concepts, types and applications of artificial intelligence (AI), a technology that enables computers and machines to simulate human intelligence. Explore the latest trends and breakthroughs in generativeAI, a technology that can create original content such as text, images, video and more.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://ai.google/",
+        "title": "Google AI - How we're making AI helpful for everyone",
+        "snippet": "Learn how Google usesAIto improve its products, services, and platforms for billions of people around the world. Explore the Gemini ecosystem, the most capableAI, and its applications, tools, and responsible practices.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-artificial-intelligence/",
+        "title": "What is Artificial Intelligence? | Microsoft Azure",
+        "snippet": "Learn what artificial intelligence (AI) is and how it works, explore the different types ofAI, see examples ofAI, and discover the benefits ofAI.",
+        "source": "duckduckgo"
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008029.3272672,
+    "type": "interaction",
+    "query": "AI",
+    "results": [
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://openai.com/",
+          "title": "Unknown",
+          "error": "Network error: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://openai.com/?_t=1748008005'"
+        }
+      },
+      {
+        "summary": "# What is AI ### What is AI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What is AI's potential for transforming our future?",
+        "key_points": [
+          "making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self",
+          "driving cars. What is AI's potential for transforming our future? ### Wanna learn more? Just start chatting and have all your questions answered! × ## Enjoying the experience? Rate DeepAI! Copied! Upload Successful! Upload Unsuccessful. Please try again. Summarizing! An error has occurred Standard [Chat with AI Characters!](/characters) [AI Text Generator](/chat/text",
+          "generator) [Math AI](/chat/mathematics) [AI Poem Generator](/chat/poet) [AI Storyteller](/chat/storyteller) [ChatGPT Alternative](/chat/chatgpt"
+        ],
+        "source": {
+          "url": "https://deepai.org/chat/what-is-ai",
+          "title": " What is AI "
+        }
+      },
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://chatgpt.com/",
+          "title": "Unknown",
+          "error": "Network error: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://chatgpt.com/?_t=1748008005'"
+        }
+      },
+      {
+        "summary": "[](/wiki/Wikipedia:Protection_policy#semi \"This article is semi-protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on --- Artificial intelligence (AI) [](/wiki/File:Dall-e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals * [Artificial general intelligence](/wiki/Artificial_general_intelligence \"Artificial general intelligence\") * [Intelligent agent](/wiki/Intelligent_agent \"Intelligent agent\") * [Recursive self-improvement](/wiki/Recursive_self-improvement \"Recursive self-improvement\") * [Planning](/wiki/Automated_planning_and_scheduling \"Automated planning and scheduling\") * [Computer vision](/wiki/Computer_vision \"Computer vision\") * [General game playing](/wiki/General_game_playing \"General game playing\") * [Knowledge representation](/wiki/Knowledge_representation_and_reasoning \"Knowledge representation and reasoning\") * [Natural language processing](/wiki/Natural_language_processing \"Natural language processing\") * [Robotics](/wiki/Robotics \"Robotics\") * [AI safety](/wiki/AI_safety \"AI safety\") Approaches * [Machine learning](/wiki/Machine_learning \"Machine learning\") * [Symbolic](/wiki/Symbolic_artificial_intelligence \"Symbolic artificial intelligence\") * [Deep learning](/wiki/Deep_learning \"Deep learning\") * [Bayesian networks](/wiki/Bayesian_network \"Bayesian network\") * [Evolutionary algorithms](/wiki/Evolutionary_algorithm \"Evolutionary algorithm\") * [Hybrid intelligent systems](/wiki/Hybrid_intelligent_system \"Hybrid intelligent system\") * [Systems integration](/wiki/Artificial_intelligence_systems_integration \"Artificial intelligence systems integration\") [Applications](/wiki/Applications_of_artificial_intelligence \"Applications of artificial intelligence\") * [Bioinformatics](/wiki/Machine_learning_in_bioinformatics \"Machine learning in bioinformatics\") * [Deepfake](/wiki/Deepfake \"Deepfake\") * [Earth sciences](/wiki/Machine_learning_in_earth_sciences \"Machine learning in earth sciences\") * [ Finance ](/wiki/Applications_of_artificial_intelligence#Finance \"Applications of artificial intelligence\") * [Generative AI](/wiki/Generative_artificial_intelligence \"Generative artificial intelligence\") * [Art](/wiki/Artificial_intelligence_art \"Artificial intelligence art\") * [Audio](/wiki/Generative_audio \"Generative audio\") * [Music](/wiki/Music_and_artificial_intelligence \"Music and artificial intelligence\") * [Government](/wiki/Artificial_intelligence_in_government \"Artificial intelligence in government\") * [Healthcare](/wiki/Artificial_intelligence_in_healthcare \"Artificial intelligence in healthcare\") * [Mental health](/wiki/Artificial_intelligence_in_mental_health \"Artificial intelligence in mental health\") * [Industry](/wiki/Artificial_intelligence_in_industry \"Artificial intelligence in industry\") * [Translation](/wiki/Machine_translation \"Machine translation\") * [ Military ](/wiki/Artificial_intelligence_arms_race \"Artificial intelligence arms race\") * [Physics](/wiki/Machine_learning_in_physics \"Machine learning in physics\") * [Projects](/wiki/List_of_artificial_intelligence_projects \"List of artificial intelligence projects\") [Philosophy](/wiki/Philosophy_of_artificial_intelligence \"Philosophy of artificial intelligence\") * [Artificial consciousness](/wiki/Artificial_consciousness \"Artificial consciousness\") * [Chinese room](/wiki/Chinese_room \"Chinese room\") * [Friendly AI](/wiki/Friendly_artificial_intelligence \"Friendly artificial intelligence\") * [Control problem](/wiki/AI_control_problem \"AI control problem\")/[Takeover](/wiki/AI_takeover \"AI takeover\") * [Ethics](/wiki/Ethics_of_artificial_intelligence \"Ethics of artificial intelligence\") * [Existential risk](/wiki/Existential_risk_from_artificial_general_intelligence \"Existential risk from artificial general intelligence\") * [Turing test](/wiki/Turing_test \"Turing test\") * [Uncanny valley](/wiki/Uncanny_valley \"Uncanny valley\") [History](/wiki/History_of_artificial_intelligence \"History of artificial intelligence\") * [Timeline](/wiki/Timeline_of_artificial_intelligence \"Timeline of artificial intelligence\") * [Progress](/wiki/Progress_in_artificial_intelligence \"Progress in artificial intelligence\") * [AI winter](/wiki/AI_winter \"AI winter\") * [AI boom](/wiki/AI_boom \"AI boom\") Glossary * [Glossary](/wiki/Glossary_of_artificial_intelligence \"Glossary of artificial intelligence\") * [v](/wiki/Template:Artificial_intelligence \"Template:Artificial intelligence\") * [t](/wiki/Template_talk:Artificial_intelligence \"Template talk:Artificial intelligence\") * [e](/wiki/Special:EditPage/Template:Artificial_intelligence \"Special:EditPage/Template:Artificial intelligence\") Artificial intelligence (AI) refers to the capability of [computational systems](/wiki/Computer \"Computer\") to perform tasks typically associated with [human intelligence](/wiki/Human_intelligence \"Human intelligence\"), such as learning, reasoning, problem-solving, perception, and decision-making.",
+        "key_points": [
+          "protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on",
+          "Artificial intelligence (AI) [](/wiki/File:Dall",
+          "e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "title": "Artificial intelligence - Wikipedia"
+        }
+      },
+      {
+        "summary": "[ artificial intelligence](https://www.britannica.com/technology/artificial-intelligence) Table of Contents * [Introduction & Top Questions](/technology/artificial-intelligence) * [What is intelligence?](/technology/artificial-intelligence#ref219078) * [Learning](/technology/artificial-intelligence#ref219079) * [Reasoning](/technology/artificial-intelligence/Reasoning) * [Problem solving](/technology/artificial-intelligence/Reasoning#ref219081) * [Perception](/technology/artificial-intelligence/Reasoning#ref219082) * [Language](/technology/artificial-intelligence/Reasoning#ref219083) * [Methods and goals in AI](/technology/artificial-intelligence/Methods-and-goals-in-AI) * [Symbolic vs. connectionist approaches](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219085) * [Artificial general intelligence (AGI), applied AI, and cognitive simulation](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219086) * [AI technology](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380007) * [Machine learning](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380008) * [Large language models and natural language processing](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380009) * [Autonomous vehicles](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380010) * [Virtual assistants](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380011) * [Risks](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380012) * [Is artificial general intelligence (AGI) possible?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible) * [Want to learn more?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible#ref388904) [ References & Edit History](https://www.britannica.com/technology/artificial-intelligence/additional-info) [ Quick Facts & Related Topics](/facts/artificial-intelligence) [ Images & Videos](https://www.britannica.com/technology/artificial-intelligence/images-videos) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [ ](https://cdn.britannica.com/72/96672-050-44278067/3d-facial-recognition-program.jpg) [ ](https://cdn.britannica.com/62/71262-050-25BFC8AB/Garry-Kasparov-Deep-Blue-IBM-computer.jpg) [ ](https://cdn.britannica.com/94/248994-050-ACACA5D2/Unreal-Keanu-Reeves-TikTok-account-on.jpg) [ ](https://cdn.britannica.com/11/239811-050-E7D2231E/ChatGPT-Conversation-Encyclopedia-article.jpg) [ ](https://cdn.britannica.com/97/248597-050-A94670A5/Aerial-Google-data-center-eemshaven-Holland-the-netherlands.jpg) [ ](https://cdn.britannica.com/75/65775-004-28DCB46E/robot-Attila-Hannibal-robots-exploration-research-project.jpg) [ ](https://cdn.britannica.com/76/65776-004-16019FEB/Genghis-robot-MIT-efficacy-robots-surface-Martian.jpg) [ ](https://cdn.britannica.com/56/65356-004-2DB7470F/Herbert-Simon-robot-compass-laser-scanner-sensors-1987.jpg) [ ](https://cdn.britannica.com/74/65774-004-6505892A/Mars-Rover-Research-Project-Three-stages-robot.jpg) For Students [ ](/summary/artificial-intelligence) [artificial intelligence summary](/summary/artificial-intelligence) Quizzes [ ](/quiz/computers-and-technology) [Computers and Technology Quiz](/quiz/computers-and-technology) Related Questions * [ What is artificial intelligence?](/question/What-is-artificial-intelligence) Read Next [ ](/story/history-of-technology-timeline) [History of Technology Timeline](/story/history-of-technology-timeline) [ ](/story/pro-and-con-artificial-intelligence) [Pro and Con: Artificial Intelligence](/story/pro-and-con-artificial-intelligence) [ ](/story/the-future-of-information-and-education) [The Future of Information and Education](/story/the-future-of-information-and-education) Discover [ ](/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar) [Ten Days That Vanished: The Switch to the Gregorian Calendar](/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar) [ ](/list/6-animals-we-ate-into-extinction) [6 Animals We Ate Into Extinction](/list/6-animals-we-ate-into-extinction) [ ](/list/7-drugs-that-changed-the-world) [7 Drugs that Changed the World](/list/7-drugs-that-changed-the-world) [ ](/story/why-is-a-bakers-dozen-13) [Why Is a Baker’s Dozen 13?](/story/why-is-a-bakers-dozen-13) [ ](/story/who-invented-the-internet) [Who Invented the Internet?](/story/who-invented-the-internet) [ ](/list/10-greatest-baseball-players-of-all-time) [10 Greatest Baseball Players of All Time](/list/10-greatest-baseball-players-of-all-time) [ ](/story/the-disappearance-of-amelia-earhart) [The Disappearance of Amelia Earhart](/story/the-disappearance-of-amelia-earhart) Contents [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [artificial intelligence](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) Image generated by the Stable Diffusion model from the prompt “the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings,” which is the definition of artificial intelligence (AI) in the Encyclopædia Britannica article on the subject. Stable Diffusion is trained on a large set of images paired with textual descriptions and uses natural language processing (NLP) to generate an image.",
+        "key_points": [
+          "intelligence) Table of Contents",
+          "[Introduction & Top Questions](/technology/artificial",
+          "intelligence)"
+        ],
+        "source": {
+          "url": "https://www.britannica.com/technology/artificial-intelligence",
+          "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, & Facts | Britannica"
+        }
+      },
+      {
+        "summary": "# What is Artificial Intelligence (AI)? Artificial intelligence (AI) is a set of technologies that enable computers to perform a variety of advanced functions, including the ability to [see](https://cloud.google.com/vision#section-8), understand and [translate spoken and written language](https://cloud.google.com/speech-to-text), [analyze data](https://cloud.google.com/vertex-ai), make recommendations, and more. AI is the backbone of innovation in modern computing, unlocking value for individuals and businesses.",
+        "key_points": [
+          "8), understand and [translate spoken and written language](https://cloud.google.com/speech",
+          "to",
+          "text), [analyze data](https://cloud.google.com/vertex"
+        ],
+        "source": {
+          "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | Google Cloud"
+        }
+      },
+      {
+        "summary": "[](/) 0 # What Is Artificial Intelligence? Definition, Uses, and Types Written by Coursera Staff • Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems.",
+        "key_points": [
+          "Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems. Today, the term “AI” describes a wide range of technologies that power many of the services and goods we use every day – from apps that recommend TV shows to chatbots that provide customer support in real time. But do all of these really constitute artificial intelligence as most of us envision it? And if not, then why do we use the term so often? In this article, you’ll learn more about artificial intelligence, what it actually does, and different types of it. In the end, you’ll also learn about some of its benefits and dangers and explore flexible courses that can help you expand your knowledge of AI even further. ### Want to build your AI skills? Enroll in AI for Everyone, an online program offered by DeepLearning.AI. In just 6 hours, you'll gain foundational knowledge about AI terminology, strategy, and the workflow of machine learning projects. Your first week is free. ### ## What is artificial intelligence? Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns. AI is an umbrella term that encompasses a wide variety of technologies, including [machine learning](https://www.coursera.org/articles/what",
+          "is",
+          "machine"
+        ],
+        "source": {
+          "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence? Definition, Uses, and Types | Coursera"
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence (AI)? 9 August 2024 Link copied [ ](https://www.linkedin.com/shareArticle?url=https://www.ibm.com/think/topics/artificial-intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial-intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial-intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole-stryker) Editorial Lead, AI Models [ Eda Kavlakoglu ](https://www.ibm.com/think/author/eda-kavlakoglu) Program Manager ## What is AI? Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+        "key_points": [
+          "intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial",
+          "intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial",
+          "intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole"
+        ],
+        "source": {
+          "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | IBM"
+        }
+      },
+      {
+        "summary": "*[v]: View this template *[t]: Discuss this template *[e]: Edit this template",
+        "key_points": [
+          "[v]: View this template",
+          "[t]: Discuss this template",
+          "[e]: Edit this template"
+        ],
+        "source": {
+          "url": "https://ai.google/",
+          "title": "\n      \n        \n        Google AI -\n      \n      How we're making AI helpful for everyone\n    "
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence? It’s the capability of a computer system to mimic human-like cognitive functions such as learning and problem-solving. ## How does artificial intelligence (AI) work?",
+        "key_points": [
+          "like cognitive functions such as learning and problem",
+          "solving. ## How does artificial intelligence (AI) work? Using math and logic, a computer system simulates the reasoning that humans use to learn from new information and make decisions. An artificially intelligent computer system makes predictions or takes actions based on patterns in existing data and can then learn from its errors to increase its accuracy. A mature AI processes new information extremely quickly and accurately, which makes it useful for complex scenarios such as self",
+          "driving cars, image recognition programs, and virtual assistants. ### How AI relates to machine learning Machine learning is considered a subset of AI. Machine learning focuses on training machines to analyze and learn from data the way humans do. Therefore, machine learning is a technique that helps develop AI systems. [ What is machine learning ](https://azure.microsoft.com/en"
+        ],
+        "source": {
+          "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-artificial-intelligence/",
+          "title": "What is Artificial Intelligence? | Microsoft Azure"
+        }
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008416.185624,
+    "type": "search_results",
+    "query": "AI",
+    "results": [
+      {
+        "url": "https://openai.com/",
+        "title": "OpenAI",
+        "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://deepai.org/chat/what-is-ai",
+        "title": "What is AI - DeepAI",
+        "snippet": "What isAI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making?AIlearns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What isAI'spotential for transforming our future?",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://chatgpt.com/",
+        "title": "ChatGPT",
+        "snippet": "ChatGPT is a free and easy-to-use chatbot that can help you with writing, learning, brainstorming and more. You can ask it anything and it will respond with relevant information, inspiration or suggestions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "title": "Artificial intelligence - Wikipedia",
+        "snippet": "Learn about the definition, history, goals, and applications of artificial intelligence (AI), the field of computer science that develops and studies methods and software that enable machines to perform tasks typically associated with human intelligence. Explore the subfields, techniques, challenges, and impacts ofAIresearch and development.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+        "snippet": "Learn about artificial intelligence (AI), the ability of a computer or robot to perform tasks like humans. ExploreAIapplications, companies, history, news, and ethical questions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+        "title": "What is Artificial Intelligence (AI)?",
+        "snippet": "Learn the basics ofAI, how it works, and its types and applications. Explore the benefits ofAIfor individuals and businesses, and how to get started with Google Cloud.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+        "title": "What is artificial intelligence (AI)? - IBM",
+        "snippet": "Learn about the concepts, types and applications of artificial intelligence (AI), a technology that enables computers and machines to simulate human intelligence. Explore the latest trends and breakthroughs in generativeAI, a technology that can create original content such as text, images, video and more.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+        "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
+        "snippet": "Learn what artificial intelligence (AI) is, how it's used today, and what it may do in the future. Explore different types ofAI, such as machine learning, deep learning, and natural language processing, and their applications in various industries.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://ai.google/learn-ai-skills/",
+        "title": "Understanding AI: AI tools, training, and skills - Google AI",
+        "snippet": "Google offers a variety of resources to help you learn about and developAIskills: Grow with Google: Develop yourAIskills with Grow with Google's various training programs, tools, and resources. Explore no-charge workshops for educators and small business owners, courses like Google Prompting Essentials to gain practicalAIskills, and Google Career Certificates in high-growth fields.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.zdnet.com/article/what-is-ai-heres-everything-you-need-to-know-about-artificial-intelligence/",
+        "title": "What is AI? Everything to know about artificial intelligence",
+        "snippet": "Learn the basics ofAI, from its definition and history to its applications and types, such as machine learning and natural language processing. Find out howAIworks, what it can and can't do, and how to use it in your life and work.",
+        "source": "duckduckgo"
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008436.5937638,
+    "type": "interaction",
+    "query": "AI",
+    "results": [
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://openai.com/",
+          "title": "Unknown",
+          "error": "Network error: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://openai.com/?_t=1748008423'"
+        }
+      },
+      {
+        "summary": "# What is AI ### What is AI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What is AI's potential for transforming our future?",
+        "key_points": [
+          "making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self",
+          "driving cars. What is AI's potential for transforming our future? ### Wanna learn more? Just start chatting and have all your questions answered! × ## Enjoying the experience? Rate DeepAI! Copied! Upload Successful! Upload Unsuccessful. Please try again. Summarizing! An error has occurred Standard [Chat with AI Characters!](/characters) [AI Text Generator](/chat/text",
+          "generator) [Math AI](/chat/mathematics) [AI Poem Generator](/chat/poet) [AI Storyteller](/chat/storyteller) [ChatGPT Alternative](/chat/chatgpt"
+        ],
+        "source": {
+          "url": "https://deepai.org/chat/what-is-ai",
+          "title": " What is AI "
+        }
+      },
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://chatgpt.com/",
+          "title": "Unknown",
+          "error": "Network error: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://chatgpt.com/?_t=1748008423'"
+        }
+      },
+      {
+        "summary": "[](/wiki/Wikipedia:Protection_policy#semi \"This article is semi-protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on --- Artificial intelligence (AI) [](/wiki/File:Dall-e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals * [Artificial general intelligence](/wiki/Artificial_general_intelligence \"Artificial general intelligence\") * [Intelligent agent](/wiki/Intelligent_agent \"Intelligent agent\") * [Recursive self-improvement](/wiki/Recursive_self-improvement \"Recursive self-improvement\") * [Planning](/wiki/Automated_planning_and_scheduling \"Automated planning and scheduling\") * [Computer vision](/wiki/Computer_vision \"Computer vision\") * [General game playing](/wiki/General_game_playing \"General game playing\") * [Knowledge representation](/wiki/Knowledge_representation_and_reasoning \"Knowledge representation and reasoning\") * [Natural language processing](/wiki/Natural_language_processing \"Natural language processing\") * [Robotics](/wiki/Robotics \"Robotics\") * [AI safety](/wiki/AI_safety \"AI safety\") Approaches * [Machine learning](/wiki/Machine_learning \"Machine learning\") * [Symbolic](/wiki/Symbolic_artificial_intelligence \"Symbolic artificial intelligence\") * [Deep learning](/wiki/Deep_learning \"Deep learning\") * [Bayesian networks](/wiki/Bayesian_network \"Bayesian network\") * [Evolutionary algorithms](/wiki/Evolutionary_algorithm \"Evolutionary algorithm\") * [Hybrid intelligent systems](/wiki/Hybrid_intelligent_system \"Hybrid intelligent system\") * [Systems integration](/wiki/Artificial_intelligence_systems_integration \"Artificial intelligence systems integration\") [Applications](/wiki/Applications_of_artificial_intelligence \"Applications of artificial intelligence\") * [Bioinformatics](/wiki/Machine_learning_in_bioinformatics \"Machine learning in bioinformatics\") * [Deepfake](/wiki/Deepfake \"Deepfake\") * [Earth sciences](/wiki/Machine_learning_in_earth_sciences \"Machine learning in earth sciences\") * [ Finance ](/wiki/Applications_of_artificial_intelligence#Finance \"Applications of artificial intelligence\") * [Generative AI](/wiki/Generative_artificial_intelligence \"Generative artificial intelligence\") * [Art](/wiki/Artificial_intelligence_art \"Artificial intelligence art\") * [Audio](/wiki/Generative_audio \"Generative audio\") * [Music](/wiki/Music_and_artificial_intelligence \"Music and artificial intelligence\") * [Government](/wiki/Artificial_intelligence_in_government \"Artificial intelligence in government\") * [Healthcare](/wiki/Artificial_intelligence_in_healthcare \"Artificial intelligence in healthcare\") * [Mental health](/wiki/Artificial_intelligence_in_mental_health \"Artificial intelligence in mental health\") * [Industry](/wiki/Artificial_intelligence_in_industry \"Artificial intelligence in industry\") * [Translation](/wiki/Machine_translation \"Machine translation\") * [ Military ](/wiki/Artificial_intelligence_arms_race \"Artificial intelligence arms race\") * [Physics](/wiki/Machine_learning_in_physics \"Machine learning in physics\") * [Projects](/wiki/List_of_artificial_intelligence_projects \"List of artificial intelligence projects\") [Philosophy](/wiki/Philosophy_of_artificial_intelligence \"Philosophy of artificial intelligence\") * [Artificial consciousness](/wiki/Artificial_consciousness \"Artificial consciousness\") * [Chinese room](/wiki/Chinese_room \"Chinese room\") * [Friendly AI](/wiki/Friendly_artificial_intelligence \"Friendly artificial intelligence\") * [Control problem](/wiki/AI_control_problem \"AI control problem\")/[Takeover](/wiki/AI_takeover \"AI takeover\") * [Ethics](/wiki/Ethics_of_artificial_intelligence \"Ethics of artificial intelligence\") * [Existential risk](/wiki/Existential_risk_from_artificial_general_intelligence \"Existential risk from artificial general intelligence\") * [Turing test](/wiki/Turing_test \"Turing test\") * [Uncanny valley](/wiki/Uncanny_valley \"Uncanny valley\") [History](/wiki/History_of_artificial_intelligence \"History of artificial intelligence\") * [Timeline](/wiki/Timeline_of_artificial_intelligence \"Timeline of artificial intelligence\") * [Progress](/wiki/Progress_in_artificial_intelligence \"Progress in artificial intelligence\") * [AI winter](/wiki/AI_winter \"AI winter\") * [AI boom](/wiki/AI_boom \"AI boom\") Glossary * [Glossary](/wiki/Glossary_of_artificial_intelligence \"Glossary of artificial intelligence\") * [v](/wiki/Template:Artificial_intelligence \"Template:Artificial intelligence\") * [t](/wiki/Template_talk:Artificial_intelligence \"Template talk:Artificial intelligence\") * [e](/wiki/Special:EditPage/Template:Artificial_intelligence \"Special:EditPage/Template:Artificial intelligence\") Artificial intelligence (AI) refers to the capability of [computational systems](/wiki/Computer \"Computer\") to perform tasks typically associated with [human intelligence](/wiki/Human_intelligence \"Human intelligence\"), such as learning, reasoning, problem-solving, perception, and decision-making.",
+        "key_points": [
+          "protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on",
+          "Artificial intelligence (AI) [](/wiki/File:Dall",
+          "e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "title": "Artificial intelligence - Wikipedia"
+        }
+      },
+      {
+        "summary": "[ artificial intelligence](https://www.britannica.com/technology/artificial-intelligence) Table of Contents * [Introduction & Top Questions](/technology/artificial-intelligence) * [What is intelligence?](/technology/artificial-intelligence#ref219078) * [Learning](/technology/artificial-intelligence#ref219079) * [Reasoning](/technology/artificial-intelligence/Reasoning) * [Problem solving](/technology/artificial-intelligence/Reasoning#ref219081) * [Perception](/technology/artificial-intelligence/Reasoning#ref219082) * [Language](/technology/artificial-intelligence/Reasoning#ref219083) * [Methods and goals in AI](/technology/artificial-intelligence/Methods-and-goals-in-AI) * [Symbolic vs. connectionist approaches](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219085) * [Artificial general intelligence (AGI), applied AI, and cognitive simulation](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219086) * [AI technology](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380007) * [Machine learning](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380008) * [Large language models and natural language processing](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380009) * [Autonomous vehicles](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380010) * [Virtual assistants](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380011) * [Risks](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380012) * [Is artificial general intelligence (AGI) possible?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible) * [Want to learn more?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible#ref388904) [ References & Edit History](https://www.britannica.com/technology/artificial-intelligence/additional-info) [ Quick Facts & Related Topics](/facts/artificial-intelligence) [ Images & Videos](https://www.britannica.com/technology/artificial-intelligence/images-videos) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [ ](https://cdn.britannica.com/72/96672-050-44278067/3d-facial-recognition-program.jpg) [ ](https://cdn.britannica.com/62/71262-050-25BFC8AB/Garry-Kasparov-Deep-Blue-IBM-computer.jpg) [ ](https://cdn.britannica.com/94/248994-050-ACACA5D2/Unreal-Keanu-Reeves-TikTok-account-on.jpg) [ ](https://cdn.britannica.com/11/239811-050-E7D2231E/ChatGPT-Conversation-Encyclopedia-article.jpg) [ ](https://cdn.britannica.com/97/248597-050-A94670A5/Aerial-Google-data-center-eemshaven-Holland-the-netherlands.jpg) [ ](https://cdn.britannica.com/75/65775-004-28DCB46E/robot-Attila-Hannibal-robots-exploration-research-project.jpg) [ ](https://cdn.britannica.com/76/65776-004-16019FEB/Genghis-robot-MIT-efficacy-robots-surface-Martian.jpg) [ ](https://cdn.britannica.com/56/65356-004-2DB7470F/Herbert-Simon-robot-compass-laser-scanner-sensors-1987.jpg) [ ](https://cdn.britannica.com/74/65774-004-6505892A/Mars-Rover-Research-Project-Three-stages-robot.jpg) For Students [ ](/summary/artificial-intelligence) [artificial intelligence summary](/summary/artificial-intelligence) Quizzes [ ](/quiz/computers-and-technology) [Computers and Technology Quiz](/quiz/computers-and-technology) Related Questions * [ What is artificial intelligence?](/question/What-is-artificial-intelligence) Read Next [ ](/story/history-of-technology-timeline) [History of Technology Timeline](/story/history-of-technology-timeline) [ ](/story/pro-and-con-artificial-intelligence) [Pro and Con: Artificial Intelligence](/story/pro-and-con-artificial-intelligence) [ ](/story/the-future-of-information-and-education) [The Future of Information and Education](/story/the-future-of-information-and-education) Discover [ ](/list/10-greatest-baseball-players-of-all-time) [10 Greatest Baseball Players of All Time](/list/10-greatest-baseball-players-of-all-time) [ ](/story/7-of-the-worlds-deadliest-plants) [7 of the World’s Deadliest Plants](/story/7-of-the-worlds-deadliest-plants) [ ](/list/12-novels-considered-the-greatest-book-ever-written) [12 Novels Considered the “Greatest Book Ever Written”](/list/12-novels-considered-the-greatest-book-ever-written) [ ](/list/6-animals-we-ate-into-extinction) [6 Animals We Ate Into Extinction](/list/6-animals-we-ate-into-extinction) [ ](/list/9-us-presidents-with-the-most-vetoes) [9 U.S. Presidents with the Most Vetoes](/list/9-us-presidents-with-the-most-vetoes) [ ](/story/how-deadly-is-quicksand) [How Deadly Is Quicksand?](/story/how-deadly-is-quicksand) [ ](/list/7-deadliest-weapons-in-history) [7 Deadliest Weapons in History](/list/7-deadliest-weapons-in-history) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [artificial intelligence](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) Image generated by the Stable Diffusion model from the prompt “the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings,” which is the definition of artificial intelligence (AI) in the Encyclopædia Britannica article on the subject.",
+        "key_points": [
+          "intelligence) Table of Contents",
+          "[Introduction & Top Questions](/technology/artificial",
+          "intelligence)"
+        ],
+        "source": {
+          "url": "https://www.britannica.com/technology/artificial-intelligence",
+          "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, & Facts | Britannica"
+        }
+      },
+      {
+        "summary": "# What is Artificial Intelligence (AI)? Artificial intelligence (AI) is a set of technologies that enable computers to perform a variety of advanced functions, including the ability to [see](https://cloud.google.com/vision#section-8), understand and [translate spoken and written language](https://cloud.google.com/speech-to-text), [analyze data](https://cloud.google.com/vertex-ai), make recommendations, and more. AI is the backbone of innovation in modern computing, unlocking value for individuals and businesses.",
+        "key_points": [
+          "8), understand and [translate spoken and written language](https://cloud.google.com/speech",
+          "to",
+          "text), [analyze data](https://cloud.google.com/vertex"
+        ],
+        "source": {
+          "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | Google Cloud"
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence (AI)? 9 August 2024 Link copied [ ](https://www.linkedin.com/shareArticle?url=https://www.ibm.com/think/topics/artificial-intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial-intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial-intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole-stryker) Editorial Lead, AI Models [ Eda Kavlakoglu ](https://www.ibm.com/think/author/eda-kavlakoglu) Program Manager ## What is AI? Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+        "key_points": [
+          "intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial",
+          "intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial",
+          "intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole"
+        ],
+        "source": {
+          "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | IBM"
+        }
+      },
+      {
+        "summary": "[](/) 0 # What Is Artificial Intelligence? Definition, Uses, and Types Written by Coursera Staff • Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems.",
+        "key_points": [
+          "Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems. Today, the term “AI” describes a wide range of technologies that power many of the services and goods we use every day – from apps that recommend TV shows to chatbots that provide customer support in real time. But do all of these really constitute artificial intelligence as most of us envision it? And if not, then why do we use the term so often? In this article, you’ll learn more about artificial intelligence, what it actually does, and different types of it. In the end, you’ll also learn about some of its benefits and dangers and explore flexible courses that can help you expand your knowledge of AI even further. ### Want to build your AI skills? Enroll in AI for Everyone, an online program offered by DeepLearning.AI. In just 6 hours, you'll gain foundational knowledge about AI terminology, strategy, and the workflow of machine learning projects. Your first week is free. ### ## What is artificial intelligence? Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns. AI is an umbrella term that encompasses a wide variety of technologies, including [machine learning](https://www.coursera.org/articles/what",
+          "is",
+          "machine"
+        ],
+        "source": {
+          "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence? Definition, Uses, and Types | Coursera"
+        }
+      },
+      {
+        "summary": "*[v]: View this template *[t]: Discuss this template *[e]: Edit this template",
+        "key_points": [
+          "[v]: View this template",
+          "[t]: Discuss this template",
+          "[e]: Edit this template"
+        ],
+        "source": {
+          "url": "https://ai.google/learn-ai-skills/",
+          "title": "\n      \n        \n        Google AI -\n      \n      \n        Understanding AI: AI tools, training, and skills\n      \n    "
+        }
+      },
+      {
+        "summary": "Innovation Part of a ZDNET Special Feature: [ Managing AI and ML in the Enterprise ](/topic/managing-ai-and-ml-in-the-enterprise/) Why you can trust ZDNET : ZDNET independently tests and researches products to bring you our best recommendations and advice. When you buy through our links, we may earn a commission. Our process 'ZDNET Recommends': What exactly does it mean?",
+        "key_points": [
+          "ai",
+          "and",
+          "ml"
+        ],
+        "source": {
+          "url": "https://www.zdnet.com/article/what-is-ai-heres-everything-you-need-to-know-about-artificial-intelligence/",
+          "title": "What is AI? Everything to know about artificial intelligence | ZDNET"
+        }
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008652.5021873,
+    "type": "search_results",
+    "query": "AI",
+    "results": [
+      {
+        "url": "https://openai.com/",
+        "title": "OpenAI",
+        "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://deepai.org/chat/what-is-ai",
+        "title": "What is AI - DeepAI",
+        "snippet": "What isAI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making?AIlearns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What isAI'spotential for transforming our future?",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "title": "Artificial intelligence - Wikipedia",
+        "snippet": "Learn about the definition, history, goals, and applications of artificial intelligence (AI), the field of computer science that develops and studies methods and software that enable machines to perform tasks typically associated with human intelligence. Explore the subfields, techniques, challenges, and impacts ofAIresearch and development.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+        "snippet": "Learn about artificial intelligence (AI), the ability of a computer or robot to perform tasks like humans. ExploreAIapplications, companies, history, news, and ethical questions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.iso.org/artificial-intelligence/what-is-ai",
+        "title": "ISO - What is artificial intelligence (AI)?",
+        "snippet": "Learn whatAIis, how it works, and what are its benefits and applications. Explore the history, types, and future ofAItechnology with ISO, the international organization for standardization.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+        "title": "What is artificial intelligence (AI)? - IBM",
+        "snippet": "Learn about the concepts, types and applications of artificial intelligence (AI), a technology that enables computers and machines to simulate human intelligence. Explore the latest trends and breakthroughs in generativeAI, a technology that can create original content such as text, images, video and more.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+        "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
+        "snippet": "Learn what artificial intelligence (AI) is, how it's used today, and what it may do in the future. Explore different types ofAI, such as machine learning, deep learning, and natural language processing, and their applications in various industries.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://ai.google/learn-ai-skills/",
+        "title": "Understanding AI: AI tools, training, and skills - Google AI",
+        "snippet": "Google offers a variety of resources to help you learn about and developAIskills: Grow with Google: Develop yourAIskills with Grow with Google's various training programs, tools, and resources. Explore no-charge workshops for educators and small business owners, courses like Google Prompting Essentials to gain practicalAIskills, and Google Career Certificates in high-growth fields.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-artificial-intelligence/",
+        "title": "What is Artificial Intelligence? | Microsoft Azure",
+        "snippet": "Some useAIto analyze tissue samples and deliver more accurate diagnoses. Some companies useAIto analyze clinical data and discover gaps in patients' treatment. And some companies useAIto analyze billions of compounds to help chemists reach discoveries faster and identify good candidates for clinical trials.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/ai/",
+        "title": "AI learning hub - Start your AI learning journey, and build practical ...",
+        "snippet": "AIlearning hub. Explore our learning hub, your trusted source to help you learnAIskills and get ready to powerAItransformation with the Microsoft Cloud. Begin yourAIlearning journey with our curated Plans and resources, designed to support business and technical roles, individuals, and organizations in buildingAIskills.",
+        "source": "duckduckgo"
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008677.6274364,
+    "type": "interaction",
+    "query": "AI",
+    "results": [
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://openai.com/",
+          "title": "Unknown",
+          "error": "HTTP 403 Forbidden - Access denied"
+        }
+      },
+      {
+        "summary": "# What is AI ### What is AI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What is AI's potential for transforming our future?",
+        "key_points": [
+          "making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self",
+          "driving cars. What is AI's potential for transforming our future? ### Wanna learn more? Just start chatting and have all your questions answered! × ## Enjoying the experience? Rate DeepAI! Copied! Upload Successful! Upload Unsuccessful. Please try again. Summarizing! An error has occurred Standard [Chat with AI Characters!](/characters) [AI Text Generator](/chat/text",
+          "generator) [Math AI](/chat/mathematics) [AI Poem Generator](/chat/poet) [AI Storyteller](/chat/storyteller) [ChatGPT Alternative](/chat/chatgpt"
+        ],
+        "source": {
+          "url": "https://deepai.org/chat/what-is-ai",
+          "title": " What is AI "
+        }
+      },
+      {
+        "summary": "[](/wiki/Wikipedia:Protection_policy#semi \"This article is semi-protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on --- Artificial intelligence (AI) [](/wiki/File:Dall-e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals * [Artificial general intelligence](/wiki/Artificial_general_intelligence \"Artificial general intelligence\") * [Intelligent agent](/wiki/Intelligent_agent \"Intelligent agent\") * [Recursive self-improvement](/wiki/Recursive_self-improvement \"Recursive self-improvement\") * [Planning](/wiki/Automated_planning_and_scheduling \"Automated planning and scheduling\") * [Computer vision](/wiki/Computer_vision \"Computer vision\") * [General game playing](/wiki/General_game_playing \"General game playing\") * [Knowledge representation](/wiki/Knowledge_representation_and_reasoning \"Knowledge representation and reasoning\") * [Natural language processing](/wiki/Natural_language_processing \"Natural language processing\") * [Robotics](/wiki/Robotics \"Robotics\") * [AI safety](/wiki/AI_safety \"AI safety\") Approaches * [Machine learning](/wiki/Machine_learning \"Machine learning\") * [Symbolic](/wiki/Symbolic_artificial_intelligence \"Symbolic artificial intelligence\") * [Deep learning](/wiki/Deep_learning \"Deep learning\") * [Bayesian networks](/wiki/Bayesian_network \"Bayesian network\") * [Evolutionary algorithms](/wiki/Evolutionary_algorithm \"Evolutionary algorithm\") * [Hybrid intelligent systems](/wiki/Hybrid_intelligent_system \"Hybrid intelligent system\") * [Systems integration](/wiki/Artificial_intelligence_systems_integration \"Artificial intelligence systems integration\") [Applications](/wiki/Applications_of_artificial_intelligence \"Applications of artificial intelligence\") * [Bioinformatics](/wiki/Machine_learning_in_bioinformatics \"Machine learning in bioinformatics\") * [Deepfake](/wiki/Deepfake \"Deepfake\") * [Earth sciences](/wiki/Machine_learning_in_earth_sciences \"Machine learning in earth sciences\") * [ Finance ](/wiki/Applications_of_artificial_intelligence#Finance \"Applications of artificial intelligence\") * [Generative AI](/wiki/Generative_artificial_intelligence \"Generative artificial intelligence\") * [Art](/wiki/Artificial_intelligence_art \"Artificial intelligence art\") * [Audio](/wiki/Generative_audio \"Generative audio\") * [Music](/wiki/Music_and_artificial_intelligence \"Music and artificial intelligence\") * [Government](/wiki/Artificial_intelligence_in_government \"Artificial intelligence in government\") * [Healthcare](/wiki/Artificial_intelligence_in_healthcare \"Artificial intelligence in healthcare\") * [Mental health](/wiki/Artificial_intelligence_in_mental_health \"Artificial intelligence in mental health\") * [Industry](/wiki/Artificial_intelligence_in_industry \"Artificial intelligence in industry\") * [Translation](/wiki/Machine_translation \"Machine translation\") * [ Military ](/wiki/Artificial_intelligence_arms_race \"Artificial intelligence arms race\") * [Physics](/wiki/Machine_learning_in_physics \"Machine learning in physics\") * [Projects](/wiki/List_of_artificial_intelligence_projects \"List of artificial intelligence projects\") [Philosophy](/wiki/Philosophy_of_artificial_intelligence \"Philosophy of artificial intelligence\") * [Artificial consciousness](/wiki/Artificial_consciousness \"Artificial consciousness\") * [Chinese room](/wiki/Chinese_room \"Chinese room\") * [Friendly AI](/wiki/Friendly_artificial_intelligence \"Friendly artificial intelligence\") * [Control problem](/wiki/AI_control_problem \"AI control problem\")/[Takeover](/wiki/AI_takeover \"AI takeover\") * [Ethics](/wiki/Ethics_of_artificial_intelligence \"Ethics of artificial intelligence\") * [Existential risk](/wiki/Existential_risk_from_artificial_general_intelligence \"Existential risk from artificial general intelligence\") * [Turing test](/wiki/Turing_test \"Turing test\") * [Uncanny valley](/wiki/Uncanny_valley \"Uncanny valley\") [History](/wiki/History_of_artificial_intelligence \"History of artificial intelligence\") * [Timeline](/wiki/Timeline_of_artificial_intelligence \"Timeline of artificial intelligence\") * [Progress](/wiki/Progress_in_artificial_intelligence \"Progress in artificial intelligence\") * [AI winter](/wiki/AI_winter \"AI winter\") * [AI boom](/wiki/AI_boom \"AI boom\") Glossary * [Glossary](/wiki/Glossary_of_artificial_intelligence \"Glossary of artificial intelligence\") * [v](/wiki/Template:Artificial_intelligence \"Template:Artificial intelligence\") * [t](/wiki/Template_talk:Artificial_intelligence \"Template talk:Artificial intelligence\") * [e](/wiki/Special:EditPage/Template:Artificial_intelligence \"Special:EditPage/Template:Artificial intelligence\") Artificial intelligence (AI) refers to the capability of [computational systems](/wiki/Computer \"Computer\") to perform tasks typically associated with [human intelligence](/wiki/Human_intelligence \"Human intelligence\"), such as learning, reasoning, problem-solving, perception, and decision-making.",
+        "key_points": [
+          "protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on",
+          "Artificial intelligence (AI) [](/wiki/File:Dall",
+          "e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "title": "Artificial intelligence - Wikipedia"
+        }
+      },
+      {
+        "summary": "[ artificial intelligence](https://www.britannica.com/technology/artificial-intelligence) Table of Contents * [Introduction & Top Questions](/technology/artificial-intelligence) * [What is intelligence?](/technology/artificial-intelligence#ref219078) * [Learning](/technology/artificial-intelligence#ref219079) * [Reasoning](/technology/artificial-intelligence/Reasoning) * [Problem solving](/technology/artificial-intelligence/Reasoning#ref219081) * [Perception](/technology/artificial-intelligence/Reasoning#ref219082) * [Language](/technology/artificial-intelligence/Reasoning#ref219083) * [Methods and goals in AI](/technology/artificial-intelligence/Methods-and-goals-in-AI) * [Symbolic vs. connectionist approaches](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219085) * [Artificial general intelligence (AGI), applied AI, and cognitive simulation](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219086) * [AI technology](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380007) * [Machine learning](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380008) * [Large language models and natural language processing](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380009) * [Autonomous vehicles](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380010) * [Virtual assistants](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380011) * [Risks](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380012) * [Is artificial general intelligence (AGI) possible?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible) * [Want to learn more?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible#ref388904) [ References & Edit History](https://www.britannica.com/technology/artificial-intelligence/additional-info) [ Quick Facts & Related Topics](/facts/artificial-intelligence) [ Images & Videos](https://www.britannica.com/technology/artificial-intelligence/images-videos) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [ ](https://cdn.britannica.com/72/96672-050-44278067/3d-facial-recognition-program.jpg) [ ](https://cdn.britannica.com/62/71262-050-25BFC8AB/Garry-Kasparov-Deep-Blue-IBM-computer.jpg) [ ](https://cdn.britannica.com/94/248994-050-ACACA5D2/Unreal-Keanu-Reeves-TikTok-account-on.jpg) [ ](https://cdn.britannica.com/11/239811-050-E7D2231E/ChatGPT-Conversation-Encyclopedia-article.jpg) [ ](https://cdn.britannica.com/97/248597-050-A94670A5/Aerial-Google-data-center-eemshaven-Holland-the-netherlands.jpg) [ ](https://cdn.britannica.com/75/65775-004-28DCB46E/robot-Attila-Hannibal-robots-exploration-research-project.jpg) [ ](https://cdn.britannica.com/76/65776-004-16019FEB/Genghis-robot-MIT-efficacy-robots-surface-Martian.jpg) [ ](https://cdn.britannica.com/56/65356-004-2DB7470F/Herbert-Simon-robot-compass-laser-scanner-sensors-1987.jpg) [ ](https://cdn.britannica.com/74/65774-004-6505892A/Mars-Rover-Research-Project-Three-stages-robot.jpg) For Students [ ](/summary/artificial-intelligence) [artificial intelligence summary](/summary/artificial-intelligence) Quizzes [ ](/quiz/computers-and-technology) [Computers and Technology Quiz](/quiz/computers-and-technology) Related Questions * [ What is artificial intelligence?](/question/What-is-artificial-intelligence) Read Next [ ](/story/history-of-technology-timeline) [History of Technology Timeline](/story/history-of-technology-timeline) [ ](/story/pro-and-con-artificial-intelligence) [Pro and Con: Artificial Intelligence](/story/pro-and-con-artificial-intelligence) [ ](/story/the-future-of-information-and-education) [The Future of Information and Education](/story/the-future-of-information-and-education) Discover [ ](/story/poker-hands-ranked) [Poker Hands Ranked](/story/poker-hands-ranked) [ ](/list/7-drugs-that-changed-the-world) [7 Drugs that Changed the World](/list/7-drugs-that-changed-the-world) [ ](/story/why-is-a-bakers-dozen-13) [Why Is a Baker’s Dozen 13?](/story/why-is-a-bakers-dozen-13) [ ](/list/6-animals-we-ate-into-extinction) [6 Animals We Ate Into Extinction](/list/6-animals-we-ate-into-extinction) [ ](/story/why-do-some-cicadas-appear-only-every-17-years) [Why Do Some Cicadas Appear Only Every 17 Years?](/story/why-do-some-cicadas-appear-only-every-17-years) [ ](/list/9-us-presidents-with-the-most-vetoes) [9 U.S. Presidents with the Most Vetoes](/list/9-us-presidents-with-the-most-vetoes) [ ](/story/water-fluoridation-just-the-facts) [Water Fluoridation: Just the Facts](/story/water-fluoridation-just-the-facts) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [artificial intelligence](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) Image generated by the Stable Diffusion model from the prompt “the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings,” which is the definition of artificial intelligence (AI) in the Encyclopædia Britannica article on the subject.",
+        "key_points": [
+          "intelligence) Table of Contents",
+          "[Introduction & Top Questions](/technology/artificial",
+          "intelligence)"
+        ],
+        "source": {
+          "url": "https://www.britannica.com/technology/artificial-intelligence",
+          "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, & Facts | Britannica"
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence (AI)? In the not-so-distant past, the idea of machines that could think, learn and make decisions was confined to the realm of science fiction. Today, [artificial intelligence (AI)](/artificial-intelligence \"artificial-intelligence-what-is\") has transcended those fictional boundaries, embedding itself into the fabric of our daily lives.",
+        "key_points": [
+          "so",
+          "distant past, the idea of machines that could think, learn and make decisions was confined to the realm of science fiction. Today, [artificial intelligence (AI)](/artificial",
+          "intelligence \"artificial"
+        ],
+        "source": {
+          "url": "https://www.iso.org/artificial-intelligence/what-is-ai",
+          "title": "ISO - What is artificial intelligence (AI)?"
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence (AI)? 9 August 2024 Link copied [ ](https://www.linkedin.com/shareArticle?url=https://www.ibm.com/think/topics/artificial-intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial-intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial-intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole-stryker) Editorial Lead, AI Models [ Eda Kavlakoglu ](https://www.ibm.com/think/author/eda-kavlakoglu) Program Manager ## What is AI? Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+        "key_points": [
+          "intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial",
+          "intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial",
+          "intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole"
+        ],
+        "source": {
+          "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | IBM"
+        }
+      },
+      {
+        "summary": "[](/) 0 # What Is Artificial Intelligence? Definition, Uses, and Types Written by Coursera Staff • Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems.",
+        "key_points": [
+          "Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems. Today, the term “AI” describes a wide range of technologies that power many of the services and goods we use every day – from apps that recommend TV shows to chatbots that provide customer support in real time. But do all of these really constitute artificial intelligence as most of us envision it? And if not, then why do we use the term so often? In this article, you’ll learn more about artificial intelligence, what it actually does, and different types of it. In the end, you’ll also learn about some of its benefits and dangers and explore flexible courses that can help you expand your knowledge of AI even further. ### Want to build your AI skills? Enroll in AI for Everyone, an online program offered by DeepLearning.AI. In just 6 hours, you'll gain foundational knowledge about AI terminology, strategy, and the workflow of machine learning projects. Your first week is free. ### ## What is artificial intelligence? Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns. AI is an umbrella term that encompasses a wide variety of technologies, including [machine learning](https://www.coursera.org/articles/what",
+          "is",
+          "machine"
+        ],
+        "source": {
+          "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence? Definition, Uses, and Types | Coursera"
+        }
+      },
+      {
+        "summary": "*[v]: View this template *[t]: Discuss this template *[e]: Edit this template",
+        "key_points": [
+          "[v]: View this template",
+          "[t]: Discuss this template",
+          "[e]: Edit this template"
+        ],
+        "source": {
+          "url": "https://ai.google/learn-ai-skills/",
+          "title": "\n      \n        \n        Google AI -\n      \n      \n        Understanding AI: AI tools, training, and skills\n      \n    "
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence? It’s the capability of a computer system to mimic human-like cognitive functions such as learning and problem-solving. ## How does artificial intelligence (AI) work?",
+        "key_points": [
+          "like cognitive functions such as learning and problem",
+          "solving. ## How does artificial intelligence (AI) work? Using math and logic, a computer system simulates the reasoning that humans use to learn from new information and make decisions. An artificially intelligent computer system makes predictions or takes actions based on patterns in existing data and can then learn from its errors to increase its accuracy. A mature AI processes new information extremely quickly and accurately, which makes it useful for complex scenarios such as self",
+          "driving cars, image recognition programs, and virtual assistants. ### How AI relates to machine learning Machine learning is considered a subset of AI. Machine learning focuses on training machines to analyze and learn from data the way humans do. Therefore, machine learning is a technique that helps develop AI systems. [ What is machine learning ](https://azure.microsoft.com/en"
+        ],
+        "source": {
+          "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-artificial-intelligence/",
+          "title": "What is Artificial Intelligence? | Microsoft Azure"
+        }
+      },
+      {
+        "summary": "Microsoft Learn # AI learning hub Explore our learning hub, your trusted source to help you learn AI skills and get ready to power AI transformation with the Microsoft Cloud. Begin your AI learning journey with our curated Plans and resources, designed to support business and technical roles, individuals, and organizations in building AI skills. ## Discover top picks * Develop an AI app with the Azure AI Foundry SDK Training \"Learn how to use the Azure AI Foundry SDK to work with resources in an AI project.\" [Get started](/en-us/training/modules/ai-foundry-sdk/?wt.mc_aihub_FoundrySDK_webpage_wwl) * Create agentic AI solutions by using Azure AI Foundry Plan \"Make the most of the latest agentic AI technologies with Azure AI Foundry in this Microsoft Learn Plan.\" [Skill up](/en-us/plans/0n5kb1t56pzndr?wt.mc_id=aihub_agenticAIPlan_webpage_cnl) * Evaluate your AI agents locally with Azure AI Evaluation SDK Documentation \"Explore the Azure AI Evaluation SDK to assess AI agents' performance, focusing on intent resolution, tool call accuracy, and task adherence.\" [Explore now](/en-us/azure/ai-foundry/how-to/develop/agent-evaluate-sdk?wt.mc_aihub_AzureAIeval_webpage_cnl) * Use structured outputs for chat models Documentation \"Learn how to use structured outputs to generate specific JSON schemas with models deployed to Azure AI model inference in Azure AI services.\" [Learn more](/en-us/azure/ai-foundry/model-inference/how-to/use-structured-outputs?pivots=programming-language-python?wt.mc_id=aihub_chatmodels_webpage_cnl) ## Microsoft AI Skills Fest Deepen your AI skills over 50 days of learning with deep dives, hackathons, and more.",
+        "key_points": [
+          "Develop an AI app with the Azure AI Foundry SDK Training \"Learn how to use the Azure AI Foundry SDK to work with resources in an AI project.\" [Get started](/en",
+          "us/training/modules/ai",
+          "foundry"
+        ],
+        "source": {
+          "url": "https://learn.microsoft.com/en-us/ai/",
+          "title": "AI learning hub - Start your AI learning journey, and build practical AI skills to use right away. | Microsoft Learn"
+        }
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008843.590003,
+    "type": "search_results",
+    "query": "AI",
+    "results": [
+      {
+        "url": "https://openai.com/",
+        "title": "OpenAI",
+        "snippet": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://deepai.org/chat/what-is-ai",
+        "title": "What is AI - DeepAI",
+        "snippet": "What isAI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making?AIlearns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What isAI'spotential for transforming our future?",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://chatgpt.com/",
+        "title": "ChatGPT",
+        "snippet": "ChatGPT is a free and easy-to-use chatbot that can help you with writing, learning, brainstorming and more. You can ask it anything and it will respond with relevant information, inspiration or suggestions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "title": "Artificial intelligence - Wikipedia",
+        "snippet": "Learn about the definition, history, goals, and applications of artificial intelligence (AI), the field of computer science that develops and studies methods and software that enable machines to perform tasks typically associated with human intelligence. Explore the subfields, techniques, challenges, and impacts ofAIresearch and development.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.britannica.com/technology/artificial-intelligence",
+        "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+        "snippet": "Learn about artificial intelligence (AI), the ability of a computer or robot to perform tasks like humans. ExploreAIapplications, companies, history, news, and ethical questions.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+        "title": "What is Artificial Intelligence (AI)? - Google Cloud",
+        "snippet": "Learn the basics ofAI, how it works, and its types and applications. Explore the benefits ofAIfor individuals and businesses, and how to get started with Google Cloud.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+        "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
+        "snippet": "Learn what artificial intelligence (AI) is, how it's used today, and what it may do in the future. Explore different types ofAI, such as machine learning, deep learning, and natural language processing, and their applications in various industries.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+        "title": "What is artificial intelligence (AI)? - IBM",
+        "snippet": "Learn about the concepts, types and applications of artificial intelligence (AI), a technology that enables computers and machines to simulate human intelligence. Explore the latest trends and breakthroughs in generativeAI, a technology that can create original content such as text, images, video and more.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://ai.google/",
+        "title": "Google AI - How we're making AI helpful for everyone",
+        "snippet": "Learn how Google usesAIto improve its products, services, and platforms for billions of people around the world. Explore the Gemini ecosystem, the most capableAI, and its applications, tools, and responsible practices.",
+        "source": "duckduckgo"
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-artificial-intelligence/",
+        "title": "What is Artificial Intelligence? | Microsoft Azure",
+        "snippet": "Learn what artificial intelligence (AI) is and how it works, explore the different types ofAI, see examples ofAI, and discover the benefits ofAI.",
+        "source": "duckduckgo"
+      }
+    ],
+    "result_count": 10
+  },
+  {
+    "timestamp": 1748008870.8738582,
+    "type": "interaction",
+    "query": "AI",
+    "results": [
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://openai.com/",
+          "title": "Unknown",
+          "error": "HTTP 403 Forbidden - Access denied"
+        }
+      },
+      {
+        "summary": "# What is AI ### What is AI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self-driving cars. What is AI's potential for transforming our future?",
+        "key_points": [
+          "making? AI learns and adapts through new data, integrating into daily life via virtual assistants, recommendation algorithms, and self",
+          "driving cars. What is AI's potential for transforming our future? ### Wanna learn more? Just start chatting and have all your questions answered! × ## Enjoying the experience? Rate DeepAI! Copied! Upload Successful! Upload Unsuccessful. Please try again. Summarizing! An error has occurred Standard [Chat with AI Characters!](/characters) [AI Text Generator](/chat/text",
+          "generator) [Math AI](/chat/mathematics) [AI Poem Generator](/chat/poet) [AI Storyteller](/chat/storyteller) [ChatGPT Alternative](/chat/chatgpt"
+        ],
+        "source": {
+          "url": "https://deepai.org/chat/what-is-ai",
+          "title": " What is AI "
+        }
+      },
+      {
+        "summary": "Failed to process this URL.",
+        "key_points": [
+          "An error occurred while processing this URL."
+        ],
+        "source": {
+          "url": "https://chatgpt.com/",
+          "title": "Unknown",
+          "error": "HTTP 403 Forbidden - Access denied"
+        }
+      },
+      {
+        "summary": "[](/wiki/Wikipedia:Protection_policy#semi \"This article is semi-protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on --- Artificial intelligence (AI) [](/wiki/File:Dall-e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals * [Artificial general intelligence](/wiki/Artificial_general_intelligence \"Artificial general intelligence\") * [Intelligent agent](/wiki/Intelligent_agent \"Intelligent agent\") * [Recursive self-improvement](/wiki/Recursive_self-improvement \"Recursive self-improvement\") * [Planning](/wiki/Automated_planning_and_scheduling \"Automated planning and scheduling\") * [Computer vision](/wiki/Computer_vision \"Computer vision\") * [General game playing](/wiki/General_game_playing \"General game playing\") * [Knowledge representation](/wiki/Knowledge_representation_and_reasoning \"Knowledge representation and reasoning\") * [Natural language processing](/wiki/Natural_language_processing \"Natural language processing\") * [Robotics](/wiki/Robotics \"Robotics\") * [AI safety](/wiki/AI_safety \"AI safety\") Approaches * [Machine learning](/wiki/Machine_learning \"Machine learning\") * [Symbolic](/wiki/Symbolic_artificial_intelligence \"Symbolic artificial intelligence\") * [Deep learning](/wiki/Deep_learning \"Deep learning\") * [Bayesian networks](/wiki/Bayesian_network \"Bayesian network\") * [Evolutionary algorithms](/wiki/Evolutionary_algorithm \"Evolutionary algorithm\") * [Hybrid intelligent systems](/wiki/Hybrid_intelligent_system \"Hybrid intelligent system\") * [Systems integration](/wiki/Artificial_intelligence_systems_integration \"Artificial intelligence systems integration\") [Applications](/wiki/Applications_of_artificial_intelligence \"Applications of artificial intelligence\") * [Bioinformatics](/wiki/Machine_learning_in_bioinformatics \"Machine learning in bioinformatics\") * [Deepfake](/wiki/Deepfake \"Deepfake\") * [Earth sciences](/wiki/Machine_learning_in_earth_sciences \"Machine learning in earth sciences\") * [ Finance ](/wiki/Applications_of_artificial_intelligence#Finance \"Applications of artificial intelligence\") * [Generative AI](/wiki/Generative_artificial_intelligence \"Generative artificial intelligence\") * [Art](/wiki/Artificial_intelligence_art \"Artificial intelligence art\") * [Audio](/wiki/Generative_audio \"Generative audio\") * [Music](/wiki/Music_and_artificial_intelligence \"Music and artificial intelligence\") * [Government](/wiki/Artificial_intelligence_in_government \"Artificial intelligence in government\") * [Healthcare](/wiki/Artificial_intelligence_in_healthcare \"Artificial intelligence in healthcare\") * [Mental health](/wiki/Artificial_intelligence_in_mental_health \"Artificial intelligence in mental health\") * [Industry](/wiki/Artificial_intelligence_in_industry \"Artificial intelligence in industry\") * [Translation](/wiki/Machine_translation \"Machine translation\") * [ Military ](/wiki/Artificial_intelligence_arms_race \"Artificial intelligence arms race\") * [Physics](/wiki/Machine_learning_in_physics \"Machine learning in physics\") * [Projects](/wiki/List_of_artificial_intelligence_projects \"List of artificial intelligence projects\") [Philosophy](/wiki/Philosophy_of_artificial_intelligence \"Philosophy of artificial intelligence\") * [Artificial consciousness](/wiki/Artificial_consciousness \"Artificial consciousness\") * [Chinese room](/wiki/Chinese_room \"Chinese room\") * [Friendly AI](/wiki/Friendly_artificial_intelligence \"Friendly artificial intelligence\") * [Control problem](/wiki/AI_control_problem \"AI control problem\")/[Takeover](/wiki/AI_takeover \"AI takeover\") * [Ethics](/wiki/Ethics_of_artificial_intelligence \"Ethics of artificial intelligence\") * [Existential risk](/wiki/Existential_risk_from_artificial_general_intelligence \"Existential risk from artificial general intelligence\") * [Turing test](/wiki/Turing_test \"Turing test\") * [Uncanny valley](/wiki/Uncanny_valley \"Uncanny valley\") [History](/wiki/History_of_artificial_intelligence \"History of artificial intelligence\") * [Timeline](/wiki/Timeline_of_artificial_intelligence \"Timeline of artificial intelligence\") * [Progress](/wiki/Progress_in_artificial_intelligence \"Progress in artificial intelligence\") * [AI winter](/wiki/AI_winter \"AI winter\") * [AI boom](/wiki/AI_boom \"AI boom\") Glossary * [Glossary](/wiki/Glossary_of_artificial_intelligence \"Glossary of artificial intelligence\") * [v](/wiki/Template:Artificial_intelligence \"Template:Artificial intelligence\") * [t](/wiki/Template_talk:Artificial_intelligence \"Template talk:Artificial intelligence\") * [e](/wiki/Special:EditPage/Template:Artificial_intelligence \"Special:EditPage/Template:Artificial intelligence\") Artificial intelligence (AI) refers to the capability of [computational systems](/wiki/Computer \"Computer\") to perform tasks typically associated with [human intelligence](/wiki/Human_intelligence \"Human intelligence\"), such as learning, reasoning, problem-solving, perception, and decision-making.",
+        "key_points": [
+          "protected.\") From Wikipedia, the free encyclopedia Intelligence of machines \"AI\" redirects here. For other uses, see [AI (disambiguation)](/wiki/AI_\\(disambiguation\\) \"AI \\(disambiguation\\)\") and [Artificial intelligence (disambiguation)](/wiki/Artificial_intelligence_\\(disambiguation\\) \"Artificial intelligence \\(disambiguation\\)\"). Part of a series on",
+          "Artificial intelligence (AI) [](/wiki/File:Dall",
+          "e_3_\\(jan_%2724\\)_artificial_intelligence_icon.png) Major goals"
+        ],
+        "source": {
+          "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "title": "Artificial intelligence - Wikipedia"
+        }
+      },
+      {
+        "summary": "[ artificial intelligence](https://www.britannica.com/technology/artificial-intelligence) Table of Contents * [Introduction & Top Questions](/technology/artificial-intelligence) * [What is intelligence?](/technology/artificial-intelligence#ref219078) * [Learning](/technology/artificial-intelligence#ref219079) * [Reasoning](/technology/artificial-intelligence/Reasoning) * [Problem solving](/technology/artificial-intelligence/Reasoning#ref219081) * [Perception](/technology/artificial-intelligence/Reasoning#ref219082) * [Language](/technology/artificial-intelligence/Reasoning#ref219083) * [Methods and goals in AI](/technology/artificial-intelligence/Methods-and-goals-in-AI) * [Symbolic vs. connectionist approaches](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219085) * [Artificial general intelligence (AGI), applied AI, and cognitive simulation](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref219086) * [AI technology](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380007) * [Machine learning](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380008) * [Large language models and natural language processing](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380009) * [Autonomous vehicles](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380010) * [Virtual assistants](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380011) * [Risks](/technology/artificial-intelligence/Methods-and-goals-in-AI#ref380012) * [Is artificial general intelligence (AGI) possible?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible) * [Want to learn more?](/technology/artificial-intelligence/Is-artificial-general-intelligence-AGI-possible#ref388904) [ References & Edit History](https://www.britannica.com/technology/artificial-intelligence/additional-info) [ Quick Facts & Related Topics](/facts/artificial-intelligence) [ Images & Videos](https://www.britannica.com/technology/artificial-intelligence/images-videos) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [ ](https://cdn.britannica.com/72/96672-050-44278067/3d-facial-recognition-program.jpg) [ ](https://cdn.britannica.com/62/71262-050-25BFC8AB/Garry-Kasparov-Deep-Blue-IBM-computer.jpg) [ ](https://cdn.britannica.com/94/248994-050-ACACA5D2/Unreal-Keanu-Reeves-TikTok-account-on.jpg) [ ](https://cdn.britannica.com/11/239811-050-E7D2231E/ChatGPT-Conversation-Encyclopedia-article.jpg) [ ](https://cdn.britannica.com/97/248597-050-A94670A5/Aerial-Google-data-center-eemshaven-Holland-the-netherlands.jpg) [ ](https://cdn.britannica.com/75/65775-004-28DCB46E/robot-Attila-Hannibal-robots-exploration-research-project.jpg) [ ](https://cdn.britannica.com/76/65776-004-16019FEB/Genghis-robot-MIT-efficacy-robots-surface-Martian.jpg) [ ](https://cdn.britannica.com/56/65356-004-2DB7470F/Herbert-Simon-robot-compass-laser-scanner-sensors-1987.jpg) [ ](https://cdn.britannica.com/74/65774-004-6505892A/Mars-Rover-Research-Project-Three-stages-robot.jpg) For Students [ ](/summary/artificial-intelligence) [artificial intelligence summary](/summary/artificial-intelligence) Quizzes [ ](/quiz/computers-and-technology) [Computers and Technology Quiz](/quiz/computers-and-technology) Related Questions * [ What is artificial intelligence?](/question/What-is-artificial-intelligence) Read Next [ ](/story/the-future-of-information-and-education) [The Future of Information and Education](/story/the-future-of-information-and-education) [ ](/story/history-of-technology-timeline) [History of Technology Timeline](/story/history-of-technology-timeline) [ ](/story/pro-and-con-artificial-intelligence) [Pro and Con: Artificial Intelligence](/story/pro-and-con-artificial-intelligence) Discover [ ](/list/7-deadliest-weapons-in-history) [7 Deadliest Weapons in History](/list/7-deadliest-weapons-in-history) [ ](/story/why-is-a-bakers-dozen-13) [Why Is a Baker’s Dozen 13?](/story/why-is-a-bakers-dozen-13) [ ](/list/9-us-presidents-with-the-most-vetoes) [9 U.S. Presidents with the Most Vetoes](/list/9-us-presidents-with-the-most-vetoes) [ ](/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar) [Ten Days That Vanished: The Switch to the Gregorian Calendar](/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar) [ ](/list/10-greatest-baseball-players-of-all-time) [10 Greatest Baseball Players of All Time](/list/10-greatest-baseball-players-of-all-time) [ ](/list/12-novels-considered-the-greatest-book-ever-written) [12 Novels Considered the “Greatest Book Ever Written”](/list/12-novels-considered-the-greatest-book-ever-written) [ ](/story/why-do-some-cicadas-appear-only-every-17-years) [Why Do Some Cicadas Appear Only Every 17 Years?](/story/why-do-some-cicadas-appear-only-every-17-years) [ ](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) [artificial intelligence](https://cdn.britannica.com/47/246247-050-F1021DE9/AI-text-to-image-photo-robot-with-computer.jpg) Image generated by the Stable Diffusion model from the prompt “the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings,” which is the definition of artificial intelligence (AI) in the Encyclopædia Britannica article on the subject.",
+        "key_points": [
+          "intelligence) Table of Contents",
+          "[Introduction & Top Questions](/technology/artificial",
+          "intelligence)"
+        ],
+        "source": {
+          "url": "https://www.britannica.com/technology/artificial-intelligence",
+          "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, & Facts | Britannica"
+        }
+      },
+      {
+        "summary": "# What is Artificial Intelligence (AI)? Artificial intelligence (AI) is a set of technologies that enable computers to perform a variety of advanced functions, including the ability to [see](https://cloud.google.com/vision#section-8), understand and [translate spoken and written language](https://cloud.google.com/speech-to-text), [analyze data](https://cloud.google.com/vertex-ai), make recommendations, and more. AI is the backbone of innovation in modern computing, unlocking value for individuals and businesses.",
+        "key_points": [
+          "8), understand and [translate spoken and written language](https://cloud.google.com/speech",
+          "to",
+          "text), [analyze data](https://cloud.google.com/vertex"
+        ],
+        "source": {
+          "url": "https://cloud.google.com/learn/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | Google Cloud"
+        }
+      },
+      {
+        "summary": "[](/) 0 # What Is Artificial Intelligence? Definition, Uses, and Types Written by Coursera Staff • Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems.",
+        "key_points": [
+          "Updated on Dec 20, 2024 Learn what artificial intelligence actually is, how it’s used today, and what it may do in the future. Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems. Today, the term “AI” describes a wide range of technologies that power many of the services and goods we use every day – from apps that recommend TV shows to chatbots that provide customer support in real time. But do all of these really constitute artificial intelligence as most of us envision it? And if not, then why do we use the term so often? In this article, you’ll learn more about artificial intelligence, what it actually does, and different types of it. In the end, you’ll also learn about some of its benefits and dangers and explore flexible courses that can help you expand your knowledge of AI even further. ### Want to build your AI skills? Enroll in AI for Everyone, an online program offered by DeepLearning.AI. In just 6 hours, you'll gain foundational knowledge about AI terminology, strategy, and the workflow of machine learning projects. Your first week is free. ### ## What is artificial intelligence? Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns. AI is an umbrella term that encompasses a wide variety of technologies, including [machine learning](https://www.coursera.org/articles/what",
+          "is",
+          "machine"
+        ],
+        "source": {
+          "url": "https://www.coursera.org/articles/what-is-artificial-intelligence",
+          "title": "What Is Artificial Intelligence? Definition, Uses, and Types | Coursera"
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence (AI)? 9 August 2024 Link copied [ ](https://www.linkedin.com/shareArticle?url=https://www.ibm.com/think/topics/artificial-intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial-intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial-intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole-stryker) Editorial Lead, AI Models [ Eda Kavlakoglu ](https://www.ibm.com/think/author/eda-kavlakoglu) Program Manager ## What is AI? Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+        "key_points": [
+          "intelligence&title=Artificial%20Intelligence) [ ](https://www.facebook.com/share.php?u=https://www.ibm.com/think/topics/artificial",
+          "intelligence) [ ](http://twitter.com/intent/tweet?text=Artificial%20Intelligence&url=https://www.ibm.com/think/topics/artificial",
+          "intelligence) ## Authors [ Cole Stryker ](https://www.ibm.com/think/author/cole"
+        ],
+        "source": {
+          "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "title": "What Is Artificial Intelligence (AI)? | IBM"
+        }
+      },
+      {
+        "summary": "*[v]: View this template *[t]: Discuss this template *[e]: Edit this template",
+        "key_points": [
+          "[v]: View this template",
+          "[t]: Discuss this template",
+          "[e]: Edit this template"
+        ],
+        "source": {
+          "url": "https://ai.google/",
+          "title": "\n      \n        \n        Google AI -\n      \n      How we're making AI helpful for everyone\n    "
+        }
+      },
+      {
+        "summary": "# What is artificial intelligence? It’s the capability of a computer system to mimic human-like cognitive functions such as learning and problem-solving. ## How does artificial intelligence (AI) work?",
+        "key_points": [
+          "like cognitive functions such as learning and problem",
+          "solving. ## How does artificial intelligence (AI) work? Using math and logic, a computer system simulates the reasoning that humans use to learn from new information and make decisions. An artificially intelligent computer system makes predictions or takes actions based on patterns in existing data and can then learn from its errors to increase its accuracy. A mature AI processes new information extremely quickly and accurately, which makes it useful for complex scenarios such as self",
+          "driving cars, image recognition programs, and virtual assistants. ### How AI relates to machine learning Machine learning is considered a subset of AI. Machine learning focuses on training machines to analyze and learn from data the way humans do. Therefore, machine learning is a technique that helps develop AI systems. [ What is machine learning ](https://azure.microsoft.com/en"
+        ],
+        "source": {
+          "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-artificial-intelligence/",
+          "title": "What is Artificial Intelligence? | Microsoft Azure"
+        }
+      }
+    ],
+    "result_count": 10
+  }
+]
